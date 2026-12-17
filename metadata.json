@@ -1,0 +1,6 @@
+{
+  "name": "The Tie Breaker",
+  "description": "An AI-powered decision analysis workspace that breaks down tough choices into structured Pros & Cons lists, weighted Comparison Tables, SWOT analyses, and clear tie-breaker verdicts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
